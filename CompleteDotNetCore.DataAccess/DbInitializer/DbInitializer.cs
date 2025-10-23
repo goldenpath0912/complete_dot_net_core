@@ -61,9 +61,9 @@ namespace CompleteDotNetCore.DataAccess.DbInitializer
                 // If Roles not created, create Admin user as well.
                 await _userManager.CreateAsync(new ApplicationUser
                 {
-                    UserName = "isitts@hotmail.com",
-                    Email = "isitts@hotmail.com",
-                    Name = "Scott Isitt",
+                    UserName = "goldenpath0912",
+                    Email = "goldenpath0912@gmail.com",
+                    Name = "Golden Path",
                     PhoneNumber = "1112223333",
                     Address = "123 Test Street",
                     City = "Citytown",
@@ -73,7 +73,7 @@ namespace CompleteDotNetCore.DataAccess.DbInitializer
 
                 // Assign Admin Role
                 ApplicationUser? user = _db.ApplicationUsers.FirstOrDefault(
-                    u => u.Email == "isitts@hotmail.com");
+                    u => u.Email == "goldenpath0912@gmail.com");
 
                 await _userManager.AddToRoleAsync(user, SD.RoleAdmin);
             }
